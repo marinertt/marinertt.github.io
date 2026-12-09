@@ -57,3 +57,10 @@ example; Atlas uses an editable starting quote, not automatic capacity pricing.
 No free tiers, credits, or taxes are deducted. Unentered request, retrieval,
 transfer, minimum-duration, backup, replica, and migration charges are excluded.
 The sample format comparison is based on synthetic orders, not client outcomes.
+
+
+## DC Transit Map
+
+`/dc-transit/` is the map guide and embedded explorer; `/dc-transit/map.html` opens it full screen. Public aggregate model data are loaded from a gzip payload and decompressed in a modern browser. No API credentials or backend are required. Map tiles use the canonical OpenStreetMap endpoint with a strict-origin-when-cross-origin referrer policy; retain attribution. Do not preload or bulk download tiles.
+
+To refresh from the local research project, run `python3 scripts/import_transit_map.py /path/to/dc-parking-project`, check the snapshot dates and map guide, then run the site and browser checks. This copies only the template, aggregated cached payload and Leaflet assets; private configuration and raw housing/address inputs are not published. The importer checks the public payload against private configuration values without printing them. Keep the guide's dates and methodology aligned with the imported snapshot.

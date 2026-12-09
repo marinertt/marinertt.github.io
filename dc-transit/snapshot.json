@@ -1,0 +1,167 @@
+{
+  "payload_sha256": "9df0c30df82ba4de7c0799417aac6215eea32f82515482cc16f91c8c2f29165a",
+  "scenarios": [
+    {
+      "id": "weekday_am",
+      "label": "Wed Dec 9 \u00b7 7\u20139 am",
+      "date": "20261209",
+      "start": "07:00:00",
+      "end": "09:00:00"
+    },
+    {
+      "id": "weekday_midday",
+      "label": "Wed Dec 9 \u00b7 noon\u20132 pm",
+      "date": "20261209",
+      "start": "12:00:00",
+      "end": "14:00:00"
+    },
+    {
+      "id": "weekday_evening",
+      "label": "Wed Dec 9 \u00b7 7\u20139 pm",
+      "date": "20261209",
+      "start": "19:00:00",
+      "end": "21:00:00"
+    },
+    {
+      "id": "saturday_midday",
+      "label": "Sat Dec 12 \u00b7 noon\u20132 pm",
+      "date": "20261212",
+      "start": "12:00:00",
+      "end": "14:00:00"
+    },
+    {
+      "id": "saturday_evening",
+      "label": "Sat Dec 12 \u00b7 7\u20139 pm",
+      "date": "20261212",
+      "start": "19:00:00",
+      "end": "21:00:00"
+    }
+  ],
+  "population": {
+    "sources": {
+      "downloaded_at": "2026-12-09T17:57:24.295138+00:00",
+      "acs_period": "2020\u20132024 ACS 5-year",
+      "sources": {
+        "housing_addresses.geojson": {
+          "source": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Location_WebMercator/MapServer/0",
+          "where": "STATUS = 'ACTIVE' AND BUILDING = 'Y' AND RESIDENTIAL_TYPE IN ('RESIDENTIAL','MIXED USE')",
+          "records": 129612,
+          "fields": [
+            "OBJECTID",
+            "MAR_ID",
+            "ADDRESS",
+            "ADDRESS_TYPE",
+            "RESIDENTIAL_TYPE",
+            "PLACEMENT",
+            "SSL",
+            "SSL_ALIGNMENT",
+            "ROUTEID",
+            "BLOCKKEY",
+            "HOUSING_UNIT_COUNT",
+            "RESIDENTIAL_UNIT_COUNT",
+            "CREATED_DATE",
+            "LAST_EDITED_DATE"
+          ],
+          "sha256": "921baf079b3b8a99eea6ec8788a629c23a83ff268195a172557b25127e74a86b",
+          "crs": "EPSG:4326"
+        },
+        "census_blocks_population.geojson": {
+          "source": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Demographic_WebMercator/MapServer/0",
+          "where": "1=1",
+          "records": 6012,
+          "fields": [
+            "OBJECTID",
+            "GEOID",
+            "GEOCODE",
+            "TRACT",
+            "BLKGRP",
+            "BLOCK",
+            "P0010001",
+            "P0050001",
+            "H0010001",
+            "H0010002",
+            "H0010003",
+            "ALAND"
+          ],
+          "sha256": "7672a3aa66cc36ba5510a46c635add2a44f3a081ea26d70a001e9cd1f9eab483",
+          "crs": "EPSG:4326"
+        },
+        "acs_b25002": {
+          "source": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/5YRData/acsdt5y2024-b25002.dat",
+          "dc_records": 778,
+          "sha256": "eb98debfe8e8533e9a8e647a8c5dca5dbe11401c4de4e4449b4a2ba7dc75620f",
+          "subset_sha256": "f9028356bf7ca9e14e90331d23115653103765c17656c991393de5e18edd0336"
+        },
+        "acs_b25008": {
+          "source": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/5YRData/acsdt5y2024-b25008.dat",
+          "dc_records": 778,
+          "sha256": "caf0a0ed0ed04f462880589096143d9f89c2e870c0e9e75c99a993cb3bf9c751",
+          "subset_sha256": "4c86ea1ab81346956d7abf4a5c97d8aa2ef7deacdaf4214bc22bfcd5dd321425"
+        }
+      }
+    },
+    "blockfaces_sha256": "b2b1222a115da8d41b87394d1557a0548b7051120cc466f1386fb7523cfe832e",
+    "method": "registered housing units \u00d7 local ACS household population / ACS total housing units; each MAR address assigned once to an outward-facing same-block curb",
+    "acs_period": "2020\u20132024",
+    "housing_snapshot": "2026-12-09",
+    "census_baseline_year": 2020,
+    "same_street_match_limit_m": 120.0,
+    "fallback_match_limit_m": 60.0,
+    "records": {
+      "source_addresses": 129612,
+      "unique_housing_addresses": 129545,
+      "duplicate_mar_removed": 0,
+      "non_address_or_missing_mar_excluded": 67,
+      "ambiguous_census_boundaries": 0,
+      "unmatched_census_points": 1,
+      "assigned_to_faces": 129453,
+      "unmatched_to_faces": 92,
+      "recorded_units": 399609.0,
+      "units_assigned_to_faces": 398059.0,
+      "modeled_residents_assigned_to_faces": 699911.1359713923,
+      "model_faces": 18313,
+      "model_blocks": 4384
+    },
+    "caveat": "Housing-based household-resident estimates mix current registered capacity with 2020\u20132024 average rates. Not observed current population, not capacity limits, and not group-quarters estimates. Shared physical buildings may have multiple address records; shared parcels are flagged.",
+    "cache_sha256": "a1f62ea0b6f87b6dc8432f61eed080fe943ddd61da685cfb2775ee5689eaf8fb"
+  },
+  "land_use": {
+    "source": {
+      "source": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Planning_Landuse_and_Zoning_WebMercator/MapServer/4",
+      "downloaded_at": "2026-12-09T17:20:03.965847+00:00",
+      "records": 132202,
+      "sha256": "7f6734437f23227aa85725f218a42e15122f079306068c5854ababa1272a01c9",
+      "fields": [
+        "OBJECTID",
+        "PRIMARYLU",
+        "USECODE",
+        "LAST_EDITED_DATE"
+      ],
+      "crs": "EPSG:4326"
+    },
+    "blockfaces_sha256": "b2b1222a115da8d41b87394d1557a0548b7051120cc466f1386fb7523cfe832e",
+    "method": "same-side outward rays from equal-length curb bins; first intersected land-use parcel",
+    "sample_spacing_metres": 5.0,
+    "maximum_outward_metres": 30.0,
+    "conflict_tolerance_metres": 0.25,
+    "minimum_known_frontage_pct": 70,
+    "dominant_frontage_pct": 70,
+    "mixed_parcel_frontage_pct": 20,
+    "residential_and_commercial_mix_pct_each": 20,
+    "geometry_quality": {
+      "geometries": 132202,
+      "skipped": 0,
+      "repaired": 19
+    },
+    "categories": {
+      "commercial": 2390,
+      "residential": 26522,
+      "unknown": 19868,
+      "mixed": 994,
+      "other": 9831
+    },
+    "uncertain": 37752,
+    "caveat": "Estimated parcel-use frontage, not building occupancy or a ground-floor business survey.",
+    "classification_sha256": "f57879f093a4c91d72082fbd735eab2adf6974a71cf94ea9968530d65f66cd7f"
+  }
+}
