@@ -16,7 +16,7 @@
 | `/job-monitor/` | Static MCP workbench simulation |
 | `/dc-transit/` | Public Transport + Parking research tabs |
 | `/dc-transit/transit/map.html` | Full-screen Public Transport map |
-| `/dc-transit/parking/` | Neighborhood parking supply evidence |
+| `/dc-transit/parking/` | Neighborhood parking curb length |
 | `/dc-transit/map.html` | Compatibility redirect to the transit map |
 
 ## Preview and checks
@@ -86,12 +86,13 @@ python3 scripts/import_transit_map.py /path/to/dc-parking-project
 - URL: `/dc-transit/#parking`; Public Transport remains the default.
 - App + immutable releases: `dc-transit/parking/`.
 - Research source: `dc-parking-project/parking/`; app source in `parking/web/`.
-- Reported supply and source coverage; not measured parking availability.
-- Current source audit: `20261210-source-audit`.
+- Current map: curb length only, in a transit-style sidebar / full-height-map layout.
+- Current derived release: `20261210-curb-length`; parent source audit: `20261210-source-audit`.
 - Publish from the research repository:
 
 ```sh
-python3 parking/src/export_site.py parking/data/20261210-source-audit --site-root /path/to/marinertt.github.io
+python3 parking/src/lengths.py parking/data/20261210-source-audit parking/data/20261210-curb-length
+python3 parking/src/export_site.py parking/data/20261210-curb-length --site-root /path/to/marinertt.github.io
 ```
 
 - Index points to one matching snapshot; payload hash checked in the browser.
