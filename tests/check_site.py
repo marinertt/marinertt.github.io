@@ -66,7 +66,9 @@ print(f'Passed: local links, assets, fragments, IDs and domain across {len(pages
 
 transit = ROOT / 'dc-transit'
 assert (transit / 'data.json.gz').stat().st_size > 0
-assert 'data.json.gz' in (transit / 'map.html').read_text()
+assert 'transit/map.html' in (transit / 'map.html').read_text()
+assert 'data.json.gz' in (transit / 'transit/map.html').read_text()
+assert (transit / 'parking/current.json').is_file()
 for path, page in pages.items():
     if path.name == 'index.html':
         assert '/dc-transit/' in page.links, f'{path}: missing transit navigation'

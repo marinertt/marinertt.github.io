@@ -2,7 +2,7 @@
 import argparse, gzip, hashlib, json, shutil
 from pathlib import Path
 parser=argparse.ArgumentParser();parser.add_argument('project',type=Path);args=parser.parse_args()
-source=args.project/'transit_connectivity'; target=Path(__file__).resolve().parents[1]/'dc-transit';target.mkdir(exist_ok=True)
+source=args.project/'transit/transit_connectivity'; target=Path(__file__).resolve().parents[1]/'dc-transit/transit';target.mkdir(parents=True,exist_ok=True)
 payload=source/'output/heatmap_data.json.gz'
 text=gzip.decompress(payload.read_bytes()).decode();data=json.loads(text)
 # Check for accidentally embedded authentication/configuration values without logging them.
@@ -26,3 +26,8 @@ assert '__PAYLOAD__' not in html and '__LEAFLET' not in html
 for name in ['leaflet.css','LEAFLET-LICENSE.txt']:shutil.copy(source/'assets'/name,target/name)
 (target/'snapshot.json').write_text(json.dumps({'payload_sha256':hashlib.sha256(payload.read_bytes()).hexdigest(),'scenarios':data['meta']['scenarios'],'population':data['meta']['population'],'land_use':data['meta']['land_use']},indent=2))
 print('Imported public map artifacts:',len(data['features']),'faces;',payload.stat().st_size,'compressed bytes')
+
+# Maintain the old aggregate download URLs; canonical assets live in transit/.
+for filename in ['data.json.gz','snapshot.json','leaflet.css','LEAFLET-LICENSE.txt','DATA-SOURCES.md']:
+    candidate=target/filename
+    if candidate.exists():shutil.copy2(candidate,target.parent/filename)

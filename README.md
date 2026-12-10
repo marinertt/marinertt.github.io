@@ -14,8 +14,10 @@
 | `/storage-consulting/` | Storage / cloud optimization |
 | `/storage-consulting/calculator/` | Interactive storage and database cost lab |
 | `/job-monitor/` | Static MCP workbench simulation |
-| `/dc-transit/` | Population / transit guide and interactive map |
-| `/dc-transit/map.html` | Full-screen transit map |
+| `/dc-transit/` | Public Transport + Parking research tabs |
+| `/dc-transit/transit/map.html` | Full-screen Public Transport map |
+| `/dc-transit/parking/` | Neighborhood parking supply evidence |
+| `/dc-transit/map.html` | Compatibility redirect to the transit map |
 
 ## Preview and checks
 
@@ -41,11 +43,11 @@ node --test tests/calculator.test.cjs
 ## DC Transit Map
 
 - [Research source](https://github.com/marinertt/dc-parking-project).
-- [Calculation notebooks](https://github.com/marinertt/dc-parking-project/tree/main/notebooks).
+- [Calculation notebooks](https://github.com/marinertt/dc-parking-project/tree/main/transit/notebooks).
 - Public aggregate model data: compressed snapshot; browser decompression.
 - No API keys or backend needed by visitors.
-- Source/terms: `dc-transit/DATA-SOURCES.md`.
-- Snapshot metadata: `dc-transit/snapshot.json`.
+- Source/terms: `dc-transit/transit/DATA-SOURCES.md`.
+- Snapshot metadata: `dc-transit/transit/snapshot.json`.
 - Refresh:
 
 ```sh
@@ -78,3 +80,34 @@ python3 scripts/import_transit_map.py /path/to/dc-parking-project
 - Refresh: `python scripts/build_pages.py --output /path/to/marinertt.github.io/job-monitor`.
 - Hosted version: simulation with synthetic postings.
 - No live job search, verification, workbook writes, or applications.
+
+## Parking tab
+
+- URL: `/dc-transit/#parking`; Public Transport remains the default.
+- App + immutable releases: `dc-transit/parking/`.
+- Research source: `dc-parking-project/parking/`; app source in `parking/web/`.
+- Reported supply and source coverage; not measured parking availability.
+- Current source audit: `20261210-source-audit`.
+- Publish from the research repository:
+
+```sh
+python3 parking/src/export_site.py parking/data/20261210-source-audit --site-root /path/to/marinertt.github.io
+```
+
+- Index points to one matching snapshot; payload hash checked in the browser.
+- No visitor API calls, API keys, or paid map service.
+- Full selected source records and metadata: versioned ZIP; retain DDOT/Census source attribution.
+- Older `/dc-transit/data.json.gz` and metadata URLs remain compatibility copies.
+
+## Parking browser checks
+
+```sh
+npm install --no-save playwright
+npx playwright install chromium
+SITE_BASE_URL=http://127.0.0.1:8001 node tests/parking.browser.cjs
+```
+
+- Optional `CHROME_BIN`: installed Chrome executable.
+- Optional `ARTIFACT_DIR`: screenshot folder.
+- Checks source totals, Southwest selection, missing counts, history/keyboard tabs, transit controls, mobile overflow.
+- Public tile requests blocked during automated checks.
