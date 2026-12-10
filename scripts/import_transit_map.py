@@ -21,6 +21,8 @@ html=html.replace("const encoded='__PAYLOAD__';",'')
 html=html.replace("const bytes=Uint8Array.from(atob(encoded),c=>c.charCodeAt(0));", "const response=await fetch('data.json.gz');if(!response.ok)throw new Error('Map data could not load. Please reload the page.');const bytes=new Uint8Array(await response.arrayBuffer());")
 html=html.replace('<title>DC · Transit connectivity by blockface</title>','<title>DC Transit Map | SPARKTACUS</title><meta name="description" content="Explore Washington DC population and scheduled bus and rail accessibility by street face.">')
 html=html.replace('<div class="eyebrow">Washington, DC / WMATA</div>','<a href="/dc-transit/" style="color:var(--teal)">← SPARKTACUS · Map guide</a><div class="eyebrow">Washington, DC / WMATA</div><p class="muted" style="font-size:11px">Saved December 2026 service · <a href="DATA-SOURCES.md">Data sources</a> · Walking links © OpenStreetMap contributors, ODbL.</p>')
+html=html.replace('__WATER_GEOMETRY__',(source/'assets/water.geojson').read_text())
+assert '__WATER_GEOMETRY__' not in html
 assert '__PAYLOAD__' not in html and '__LEAFLET' not in html
 (target/'map.html').write_text(html)
 for name in ['leaflet.css','LEAFLET-LICENSE.txt']:shutil.copy(source/'assets'/name,target/name)
