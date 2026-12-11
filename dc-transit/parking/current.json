@@ -1,7 +1,7 @@
 {
-  "snapshot_id": "20261210-access-reviewed",
-  "directory": "snapshots/20261210-access-reviewed/",
-  "payload": "snapshots/20261210-access-reviewed/parking.json.gz",
-  "payload_sha256": "1e0edf8171899a93677039a674b022bd2a8631e583bdb7780b5ece53e4b07c63",
-  "archive_sha256": "bc88212ab3f4d159fd76009582933e1520d2e52a21ca87080ff59060df59e4f7"
+  "snapshot_id": "20261210-access-expanded",
+  "directory": "snapshots/20261210-access-expanded/",
+  "payload": "snapshots/20261210-access-expanded/parking.json.gz",
+  "payload_sha256": "c30ba434aecda05ea94a65ad304ee67f50eaf9a1228f81ffa4747addc944185c",
+  "archive_sha256": "8807005e25e4bb442988d0510e502c6800ea05085af26e0870b3010c3ca738a4"
 }
