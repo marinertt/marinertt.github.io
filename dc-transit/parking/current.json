@@ -1,7 +1,7 @@
 {
-  "snapshot_id": "20261210-curb-length",
-  "directory": "snapshots/20261210-curb-length/",
-  "payload": "snapshots/20261210-curb-length/parking.json.gz",
-  "payload_sha256": "f6238e67d83cf6a6976b9c3b3c155ed8e60bd29f03fceabfe80a0536367df6d2",
-  "archive_sha256": "999ea5eb1c86ec39f35fe99edf99cf46e3af124c00313c6a3c6343f2df85cf9f"
+  "snapshot_id": "20261210-access-reviewed",
+  "directory": "snapshots/20261210-access-reviewed/",
+  "payload": "snapshots/20261210-access-reviewed/parking.json.gz",
+  "payload_sha256": "1e0edf8171899a93677039a674b022bd2a8631e583bdb7780b5ece53e4b07c63",
+  "archive_sha256": "bc88212ab3f4d159fd76009582933e1520d2e52a21ca87080ff59060df59e4f7"
 }
