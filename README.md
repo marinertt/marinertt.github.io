@@ -117,6 +117,5 @@ SITE_BASE_URL=http://127.0.0.1:8001 node tests/parking.browser.cjs
 
 - `/the-other-half/`: synthetic hiring experiment, hidden-outcome reveal, review controls, interview replays, exports and versioned scenario links.
 - `/the-other-half/#assumption-tracker`: sourced evidence and limitations on the selective-labels premise; employer prevalence remains unestablished.
-- `/the-other-half/story/`: short post about the research side quest.
 
 Built from `marinertt/the-other-half` with `npm run build:site`. Copy that project's `dist/` into `the-other-half/` here. Preserve the subdirectory asset base and the homepage and portfolio navigation links. No backend or real applicant data.
