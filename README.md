@@ -119,3 +119,5 @@ SITE_BASE_URL=http://127.0.0.1:8001 node tests/parking.browser.cjs
 - `/the-other-half/#assumption-tracker`: sourced evidence and limitations on the selective-labels premise; employer prevalence remains unestablished.
 
 Built from `marinertt/the-other-half` with `npm run build:site`. Copy that project's `dist/` into `the-other-half/` here. Preserve the subdirectory asset base and the homepage and portfolio navigation links. No backend or real applicant data.
+
+The experiment's `#who-gets-missed` section covers eight research examples: autistic candidates and question design, observed-task pressure, accents, disability disclosure, motherhood signals, racialized names, age cues, and cultural matching. A featured autism video/transcript comparison and newer alternative-assessment studies show why the evidence format matters. Each example identifies outcomes, favored comparisons, limitations and primary sources. Research filters and selected-policy context do not assign demographic identities or penalties to simulated people.
