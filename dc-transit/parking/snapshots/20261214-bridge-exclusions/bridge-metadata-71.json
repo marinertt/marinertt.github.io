@@ -1,0 +1,316 @@
+{
+  "currentVersion": 11.5,
+  "cimVersion": "3.5.0",
+  "id": 71,
+  "name": "Hidden Bridges",
+  "type": "Feature Layer",
+  "description": "Bridges: All bridges are digitized as polygons. Bridges carry roads or railroads over water. Outside edges of all bridges delineated. Also bridge deck locations or clear spans where deck is not visible. This includes all overpasses (bridges that carry traffic over roads or railroads) and underpasses. Outside edge of all overpasses delineated. Bridges overlap road polygons. Pedestrian bridges are not captured. Tunnel Entrances: Entire tunnels are not captured, but all entrances to a tunnel are captured as polygons illustrating the width of the tunnel. Polygons plotted around tunnel openings and any abutments or walls which identify the tunnel entrance.  Hidden Bridges: Hidden bridges are features that run under other features such as other bridges, overpasses, or tunnels and are not fully visible in an aerial photograph. The locations are interpreted based on the information visible on either side of the bridge.",
+  "geometryType": "esriGeometryPolygon",
+  "sourceSpatialReference": {
+    "wkid": 26985,
+    "latestWkid": 26985,
+    "xyTolerance": 0.002,
+    "zTolerance": 2,
+    "mTolerance": 0.001,
+    "falseX": -36747099.9995,
+    "falseY": -29091499.999,
+    "xyUnits": 1000,
+    "falseZ": 0,
+    "zUnits": 1,
+    "falseM": 0,
+    "mUnits": 1
+  },
+  "spatialReference": {
+    "wkid": 102100,
+    "latestWkid": 3857,
+    "xyTolerance": 0.001,
+    "zTolerance": 0.001,
+    "mTolerance": 0.001,
+    "falseX": -20037700,
+    "falseY": -30241100,
+    "xyUnits": 10000,
+    "falseZ": -100000,
+    "zUnits": 10000,
+    "falseM": -100000,
+    "mUnits": 10000
+  },
+  "copyrightText": "Office of the Chief of Technology Officer",
+  "parentLayer": {
+    "id": 70,
+    "name": "Hidden Transportation Features"
+  },
+  "subLayers": [],
+  "minScale": 0,
+  "maxScale": 0,
+  "referenceScale": 0.0,
+  "drawingInfo": {
+    "renderer": {
+      "type": "simple",
+      "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSForwardDiagonal",
+        "color": [
+          168,
+          168,
+          0,
+          255
+        ],
+        "outline": {
+          "type": "esriSLS",
+          "style": "esriSLSSolid",
+          "color": [
+            168,
+            168,
+            0,
+            255
+          ],
+          "width": 1
+        }
+      }
+    },
+    "scaleSymbols": true,
+    "transparency": 0,
+    "labelingInfo": null
+  },
+  "defaultVisibility": true,
+  "extent": {
+    "xmin": -8584584.8789091,
+    "ymin": 4691962.683908619,
+    "xmax": -8561745.824144421,
+    "ymax": 4719531.823949605,
+    "spatialReference": {
+      "wkid": 102100,
+      "latestWkid": 3857,
+      "xyTolerance": 0.001,
+      "zTolerance": 0.001,
+      "mTolerance": 0.001,
+      "falseX": -20037700,
+      "falseY": -30241100,
+      "xyUnits": 10000,
+      "falseZ": -100000,
+      "zUnits": 10000,
+      "falseM": -100000,
+      "mUnits": 10000
+    }
+  },
+  "hasAttachments": false,
+  "htmlPopupType": "esriServerHTMLPopupTypeNone",
+  "displayField": "FEATURECODE",
+  "typeIdField": null,
+  "subtypeFieldName": null,
+  "subtypeField": null,
+  "defaultSubtypeCode": null,
+  "fields": [
+    {
+      "name": "FEATURECODE",
+      "type": "esriFieldTypeSmallInteger",
+      "alias": "Feature Code",
+      "domain": {
+        "type": "codedValue",
+        "name": "BRIDGETUNNEL_CODE_4",
+        "description": "Bridge Tunnel Code",
+        "codedValues": [
+          {
+            "name": "BRIDGE",
+            "code": 1500
+          },
+          {
+            "name": "HIDDEN BRIDGE",
+            "code": 1501
+          },
+          {
+            "name": "TUNNEL",
+            "code": 1520
+          },
+          {
+            "name": "PEDESTRIAN BRIDGE",
+            "code": 1523
+          }
+        ],
+        "mergePolicy": "esriMPTDefaultValue",
+        "splitPolicy": "esriSPTDuplicate"
+      }
+    },
+    {
+      "name": "DESCRIPTION",
+      "type": "esriFieldTypeString",
+      "alias": "Description",
+      "length": 50,
+      "domain": null
+    },
+    {
+      "name": "CAPTUREACTION",
+      "type": "esriFieldTypeString",
+      "alias": "Capture Action",
+      "length": 1,
+      "domain": {
+        "type": "codedValue",
+        "name": "CAPTUREACTION_CODE_4",
+        "description": "Capture Action",
+        "codedValues": [
+          {
+            "name": "Add",
+            "code": "A"
+          },
+          {
+            "name": "Delete",
+            "code": "D"
+          },
+          {
+            "name": "Existing",
+            "code": "E"
+          },
+          {
+            "name": "Update",
+            "code": "U"
+          }
+        ],
+        "mergePolicy": "esriMPTDefaultValue",
+        "splitPolicy": "esriSPTDuplicate"
+      }
+    },
+    {
+      "name": "CAPTUREDATE",
+      "type": "esriFieldTypeDate",
+      "alias": "Capture Date",
+      "length": 8,
+      "domain": null
+    },
+    {
+      "name": "BRIDGE_ID",
+      "type": "esriFieldTypeString",
+      "alias": "Bridge Identifier",
+      "length": 50,
+      "domain": null
+    },
+    {
+      "name": "OBJECTID",
+      "type": "esriFieldTypeOID",
+      "alias": "OBJECTID",
+      "domain": null
+    },
+    {
+      "name": "SHAPE",
+      "type": "esriFieldTypeGeometry",
+      "alias": "SHAPE",
+      "domain": null
+    },
+    {
+      "name": "GLOBALID",
+      "type": "esriFieldTypeGlobalID",
+      "alias": "GLOBALID",
+      "length": 38,
+      "domain": null
+    }
+  ],
+  "geometryField": {
+    "name": "SHAPE",
+    "type": "esriFieldTypeGeometry",
+    "alias": "SHAPE"
+  },
+  "indexes": [
+    {
+      "name": "R54491_SDE_ROWID_UK",
+      "fields": "OBJECTID",
+      "isAscending": true,
+      "isUnique": true,
+      "description": ""
+    },
+    {
+      "name": "UUID_54491",
+      "fields": "GLOBALID",
+      "isAscending": true,
+      "isUnique": true,
+      "description": ""
+    },
+    {
+      "name": "A18655_IX1",
+      "fields": "SHAPE",
+      "isAscending": true,
+      "isUnique": true,
+      "description": ""
+    }
+  ],
+  "subtypes": [],
+  "relationships": [],
+  "canModifyLayer": true,
+  "canScaleSymbols": false,
+  "hasLabels": false,
+  "capabilities": "Map,Query,Data",
+  "maxRecordCount": 2000,
+  "maxSelectionCount": 2000,
+  "supportsStatistics": true,
+  "supportsExceedsLimitStatistics": true,
+  "supportsAdvancedQueries": true,
+  "supportedQueryFormats": "JSON, geoJSON, PBF",
+  "isDataVersioned": false,
+  "effectiveMinScale": 140000,
+  "ownershipBasedAccessControlForFeatures": {
+    "allowOthersToQuery": true
+  },
+  "useStandardizedQueries": true,
+  "supportedSpatialRelationships": [
+    "esriSpatialRelIntersects",
+    "esriSpatialRelContains",
+    "esriSpatialRelCrosses",
+    "esriSpatialRelEnvelopeIntersects",
+    "esriSpatialRelIndexIntersects",
+    "esriSpatialRelOverlaps",
+    "esriSpatialRelTouches",
+    "esriSpatialRelWithin",
+    "esriSpatialRelRelation"
+  ],
+  "advancedQueryCapabilities": {
+    "useStandardizedQueries": true,
+    "supportsStatistics": true,
+    "supportsPercentileStatistics": true,
+    "supportsHavingClause": true,
+    "supportsOrderBy": true,
+    "supportsDistinct": true,
+    "supportsCountDistinct": true,
+    "supportsAdvancedQueryRelated": true,
+    "supportsQueryRelatedPagination": true,
+    "supportsPagination": true,
+    "supportsLod": false,
+    "supportsQueryWithLodSR": false,
+    "supportsTrueCurve": true,
+    "supportsQueryWithDatumTransformation": true,
+    "supportsReturningQueryExtent": true,
+    "supportsQueryWithDistance": true,
+    "supportsSqlExpression": true,
+    "supportsTimeRelation": true,
+    "supportsSqlFormat": false,
+    "supportsQueryAnalytic": true,
+    "supportsCurrentUserQueries": true
+  },
+  "supportsDatumTransformation": true,
+  "advancedQueryAnalyticCapabilities": {
+    "supportsLinearRegression": true,
+    "supportsAsync": false,
+    "supportsPercentileAnalytic": true
+  },
+  "dateFieldsTimeReference": {
+    "timeZone": "Eastern Standard Time",
+    "timeZoneIANA": "America/New_York",
+    "respectsDaylightSaving": true
+  },
+  "preferredTimeReference": null,
+  "datesInUnknownTimezone": false,
+  "hasGeometryProperties": true,
+  "geometryProperties": {
+    "shapeAreaFieldName": "SHAPE.AREA",
+    "shapeLengthFieldName": "SHAPE.LEN",
+    "units": "esriMeters",
+    "mapUnits": {
+      "uwkid": 9001
+    }
+  },
+  "hasMetadata": true,
+  "isDataArchived": false,
+  "archivingInfo": {
+    "supportsQueryWithHistoricMoment": false,
+    "startArchivingMoment": -1
+  },
+  "supportsCoordinatesQuantization": true,
+  "supportsDynamicLegends": true
+}

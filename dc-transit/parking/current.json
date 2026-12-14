@@ -1,7 +1,7 @@
 {
-  "snapshot_id": "20261214-sw-frontages",
-  "directory": "snapshots/20261214-sw-frontages/",
-  "payload": "snapshots/20261214-sw-frontages/parking.json.gz",
-  "payload_sha256": "779c56a5e411ed1f766bbaa4d32c5811e41ad5551f038fbdff007cd9217ee3a4",
-  "archive_sha256": "21aceb63ba5ce42663c2fcd715582cb9579f2c579804d2988e003b4c2cd43a33"
+  "snapshot_id": "20261214-bridge-exclusions",
+  "directory": "snapshots/20261214-bridge-exclusions/",
+  "payload": "snapshots/20261214-bridge-exclusions/parking.json.gz",
+  "payload_sha256": "50d352bb7fdfcfc8e6e2bc882d595fbb6fb559b397faf44ab5470c62134273fa",
+  "archive_sha256": "098fec392cf2233eb84cad9173ea64822bc377458b5b858eac4faeab22db71ee"
 }
