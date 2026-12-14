@@ -1,7 +1,7 @@
 {
-  "snapshot_id": "20261214-no-wharf-curbs",
-  "directory": "snapshots/20261214-no-wharf-curbs/",
-  "payload": "snapshots/20261214-no-wharf-curbs/parking.json.gz",
-  "payload_sha256": "52096c0ad3e73087cdca2ec9bd43197e7cff7be12688ce88a7498a49c0499a3a",
-  "archive_sha256": "48360e4fb37dd4bfdfbb02d6beb2182da77494dc9d366c298839a574262db422"
+  "snapshot_id": "20261214-sw-frontages",
+  "directory": "snapshots/20261214-sw-frontages/",
+  "payload": "snapshots/20261214-sw-frontages/parking.json.gz",
+  "payload_sha256": "779c56a5e411ed1f766bbaa4d32c5811e41ad5551f038fbdff007cd9217ee3a4",
+  "archive_sha256": "21aceb63ba5ce42663c2fcd715582cb9579f2c579804d2988e003b4c2cd43a33"
 }
