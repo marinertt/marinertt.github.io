@@ -1,7 +1,7 @@
 {
-  "snapshot_id": "20261213-no-highways",
-  "directory": "snapshots/20261213-no-highways/",
-  "payload": "snapshots/20261213-no-highways/parking.json.gz",
-  "payload_sha256": "69de6f0eb8da1427ec8300d0e23eae8e00d9196789e4ef36f7773ed24bac7878",
-  "archive_sha256": "b82454ce9bc2019b4005ce9c24709e3ca00b1c4518ffe67c0cede91f35fd187d"
+  "snapshot_id": "20261214-no-wharf-curbs",
+  "directory": "snapshots/20261214-no-wharf-curbs/",
+  "payload": "snapshots/20261214-no-wharf-curbs/parking.json.gz",
+  "payload_sha256": "52096c0ad3e73087cdca2ec9bd43197e7cff7be12688ce88a7498a49c0499a3a",
+  "archive_sha256": "48360e4fb37dd4bfdfbb02d6beb2182da77494dc9d366c298839a574262db422"
 }
