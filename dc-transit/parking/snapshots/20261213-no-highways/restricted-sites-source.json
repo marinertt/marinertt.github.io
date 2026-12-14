@@ -1,0 +1,13 @@
+{
+  "source": "Composite of pinned DC GIS installation boundaries and DDOT curb-record geometry",
+  "review_date": "2026-12-10",
+  "features": 12,
+  "sha256": "9580f4c08395ab367f6cee3fcc0ed48c38a52ce792e3e7f960adc9a7a7496f47",
+  "parent_access_files": {
+    "restricted-sites.geojson": "951c9119eebfd879474bc03f305b5fff8941420b5edc15458a4e7def032407c5",
+    "access-registry.json": "8b666f93135bdc0b1fdb8efa51e69a0ba595cd5a34af50e1eba2c71a7411a029",
+    "restricted-sites-metadata.json": "e6428bd956ab53451f15ad7ed949a220b2024c3594c0b76c304ca4b0233b2f9e",
+    "restricted-sites-source.json": "421d2f6a5f942d6950deee5f46d9be1e2e93c35bd7361d9056330e2c4cd908d0"
+  },
+  "curbs_sha256": "db71ca3f831cc9c6555b69ebdf85b295e2bea77dd40e386c6b42cbf2396afff5"
+}

@@ -1,7 +1,7 @@
 {
-  "snapshot_id": "20261210-access-expanded",
-  "directory": "snapshots/20261210-access-expanded/",
-  "payload": "snapshots/20261210-access-expanded/parking.json.gz",
-  "payload_sha256": "c30ba434aecda05ea94a65ad304ee67f50eaf9a1228f81ffa4747addc944185c",
-  "archive_sha256": "8807005e25e4bb442988d0510e502c6800ea05085af26e0870b3010c3ca738a4"
+  "snapshot_id": "20261213-no-highways",
+  "directory": "snapshots/20261213-no-highways/",
+  "payload": "snapshots/20261213-no-highways/parking.json.gz",
+  "payload_sha256": "69de6f0eb8da1427ec8300d0e23eae8e00d9196789e4ef36f7773ed24bac7878",
+  "archive_sha256": "b82454ce9bc2019b4005ce9c24709e3ca00b1c4518ffe67c0cede91f35fd187d"
 }
